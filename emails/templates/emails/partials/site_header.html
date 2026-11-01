@@ -1,0 +1,9 @@
+{% load static %}<header class="site-header container">
+  <a class="brand" href="{% url 'emails:home' %}">
+    <img class="brand__logo" src="{% static 'emails/img/mailsentra-logo.png' %}" alt="MailSentra" width="2087" height="753">
+  </a>
+  <p class="status-pill">
+    <span class="status-pill__dot" aria-hidden="true"></span>
+    <span>Preview</span>
+  </p>
+</header>

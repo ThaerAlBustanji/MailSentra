@@ -1,0 +1,83 @@
+{
+  "stats": {
+    "rows": 365448,
+    "drop: likely SMS": 27800,
+    "drop: near-duplicate of MailSentra data": 13640,
+    "drop: over 100k chars": 116,
+    "drop: duplicate within external data": 80832,
+    "drop: exact match with MailSentra data": 114,
+    "drop: no words": 18,
+    "drop: empty": 3,
+    "drop: Arabic-dominant": 2,
+    "drop: same text with conflicting labels": 12,
+    "kept": 242911
+  },
+  "by_label": {
+    "ham": {
+      "rows": 168455,
+      "likely SMS": 12601,
+      "credential-like": 9092,
+      "fraud-like (only)": 1470,
+      "mentions enron": 41368,
+      "mentions monkey.org": 6,
+      "over 100k": 107,
+      "empty": 1
+    },
+    "spam": {
+      "rows": 154148,
+      "likely SMS": 11654,
+      "credential-like": 9087,
+      "fraud-like (only)": 5199,
+      "mentions enron": 4598,
+      "mentions monkey.org": 0,
+      "over 100k": 4,
+      "empty": 1
+    },
+    "phishing": {
+      "rows": 42845,
+      "likely SMS": 3562,
+      "credential-like": 3568,
+      "fraud-like (only)": 1747,
+      "mentions enron": 2,
+      "mentions monkey.org": 0,
+      "empty": 1,
+      "over 100k": 5
+    }
+  },
+  "kept_by_label": {
+    "ham": 110385,
+    "spam": 93448,
+    "phishing": 39078
+  },
+  "texts_with_conflicting_labels": 20,
+  "exact_overlap_by_reference": {
+    "Phishing_Email.csv (Kaggle phishing; not used in splits)": 350,
+    "final_email_train/validation/test.csv": 106,
+    "three_class_bilingual_with_tweets.csv (all splits)": 106,
+    "Spam Email.csv (source of final_email_*)": 114
+  },
+  "near_overlap_by_reference": {
+    "three_class_bilingual_with_tweets.csv (all splits)": 11370,
+    "Spam Email.csv (source of final_email_*)": 2270
+  },
+  "label_cross_with_known_sources": {
+    "Phishing_Email.csv | ours=Phishing Email | external=ham": 1,
+    "Phishing_Email.csv | ours=Phishing Email | external=phishing": 54,
+    "Phishing_Email.csv | ours=Phishing Email | external=spam": 281,
+    "Phishing_Email.csv | ours=Safe Email | external=ham": 14,
+    "Spam | ours=0 | external=ham": 1,
+    "Spam | ours=1 | external=phishing": 23,
+    "Spam | ours=1 | external=spam": 90
+  },
+  "seconds": 290,
+  "export": {
+    "file": "external_hf_locuoco_ham_spam_INTERNAL_ONLY.csv",
+    "rows_by_label": {
+      "ham": 110385,
+      "spam": 93448
+    },
+    "excluded_phishing_rows": 39078,
+    "bytes": 415238327,
+    "sha256": "289ef2acedb020f2b3f59a96a377464d7a819f39fc7d79f6370427f174eb5648"
+  }
+}

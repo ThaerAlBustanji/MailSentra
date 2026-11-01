@@ -1,0 +1,288 @@
+split,text,label,language,source,source_id,group_id,pair_id,source_type
+train,"Subject: Thanks for your order, Maya
+Hi Maya,
+
+We've got your order for a ceramic teapot and a set of four mugs. Your total was 42.50 EUR, paid by card.
+
+We'll let you know as soon as it ships.
+
+Thanks for shopping with Clayworks Studio",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-001,en_syn_tx:order,,synthetic_english_email
+train,"Subject: Order 77019 received
+Hello,
+
+This confirms we received order 77019: one pair of trail running shoes, size 42, in grey.
+
+Payment has been received and your order is being prepared in our warehouse.
+
+Peakline Outdoor",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-002,en_syn_tx:order,,synthetic_english_email
+train,"Subject: We're preparing your order
+Hi Jordan,
+
+Your order of printer paper, toner and two desk organisers is being packed. Order number OF-20331.
+
+If you need to change the delivery address, just reply to this email before 5 pm today.
+
+OfficeHub customer team",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-003,en_syn_tx:order,,synthetic_english_email
+train,"Subject: Your order summary
+Dear Ms. Novak,
+
+Thank you for your purchase. Here is a summary of your order:
+- Wool scarf, navy, 1 x 29.00 EUR
+- Gift wrapping, 1 x 3.00 EUR
+Total: 32.00 EUR
+
+Your order will be dispatched within two working days.
+
+Kind regards,
+Lindgren & Co.",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-004,en_syn_tx:order,,synthetic_english_email
+train,"Subject: Order confirmed: weekly groceries
+Hi Sam,
+
+Your grocery order for Saturday between 9 and 11 am is confirmed. We'll substitute items only if you allowed it in your preferences.
+
+Your receipt will be emailed after delivery.
+
+FreshCart",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-005,en_syn_tx:order,,synthetic_english_email
+train,"Subject: Your book order is confirmed
+Hello Ines,
+
+Thank you for ordering ""The Quiet Garden"" (hardback). Your payment was successful and the book is in stock.
+
+We expect to send it tomorrow.
+
+Happy reading,
+Corner Pages Bookshop",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-006,en_syn_tx:order,,synthetic_english_email
+train,"Subject: Order 5521 - thank you
+Hi Arjun,
+
+Thanks for your order of a 27-inch monitor and an HDMI cable. Order 5521 has been accepted and paid.
+
+You'll receive another email with delivery details once the courier collects it.
+
+Voltline Electronics",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-007,en_syn_tx:order,,synthetic_english_email
+train,"Subject: Your pre-order is reserved
+Dear Felix,
+
+Your pre-order for the limited edition board game is reserved. We will charge your card only when the game is released next month and ready to ship.
+
+You can cancel at no cost until then from your order history.
+
+Tabletop Haven",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-008,en_syn_tx:order,,synthetic_english_email
+train,"Subject: Your order is on its way
+Hi Maya,
+
+Good news! Your Clayworks Studio order has left our studio and is now with the courier.
+
+Tracking number: CW-448120. Estimated delivery: Wednesday.
+
+Thanks again for your order.",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-009,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: Shipped: order OF-20331
+Hello Jordan,
+
+Your order OF-20331 has shipped in two boxes. You can follow the delivery status in the Orders section of your OfficeHub account.
+
+OfficeHub customer team",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-010,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: Tracking update for your parcel
+Hi Lucia,
+
+Your parcel reached our regional sorting centre this morning and is scheduled for delivery tomorrow between 10 am and 2 pm.
+
+No action is needed.
+
+SwiftPost",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-011,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: Your package has been dispatched
+Dear Mr. Okafor,
+
+Your order of garden tools was dispatched today. The tracking number is GT-90215 and the carrier is Northline Freight.
+
+Please allow 3 to 4 working days for delivery.
+
+Greenhand Supplies",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-012,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: Part of your order has shipped
+Hi Priya,
+
+The first item from your order (the desk lamp) has shipped. The bookshelf is coming from another warehouse and will ship separately later this week.
+
+You won't be charged any extra shipping.
+
+Homeline",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-013,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: Delivery date updated
+Hello Tom,
+
+Your parcel is running a day late because of high volumes at the depot. The new estimated delivery date is Friday.
+
+We're sorry for the wait.
+
+CityExpress Couriers",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-014,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: Your order has left the warehouse
+Hi Elena,
+
+Your skincare order is packed and on its way. Tracking number SK-11873.
+
+It usually arrives within 2 working days. Thank you for choosing Bloom Botanics.",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-015,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: International shipment update
+Dear customer,
+
+Your shipment has cleared customs and is now with the local delivery partner. Expected delivery is Monday.
+
+Tracking reference: INT-602784.
+
+GlobeShip Logistics",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-016,en_syn_tx:shipping,,synthetic_english_email
+train,"Subject: Delivered: your Corner Pages order
+Hello Ines,
+
+Your book was delivered today at 11:20 and placed in your mailbox.
+
+We hope you enjoy it!
+
+Corner Pages Bookshop",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-017,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Your parcel was left with a neighbour
+Hi Lucia,
+
+We couldn't reach you at 15:40, so your parcel was left with your neighbour at number 8, as allowed in your delivery preferences.
+
+SwiftPost",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-018,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Your groceries have been delivered
+Hi Sam,
+
+Your FreshCart order was delivered at 10:05. Two items were substituted: oat milk (different brand) and green apples.
+
+Your receipt is attached. Enjoy your weekend!",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-019,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Delivery complete
+Dear Mr. Okafor,
+
+Your Greenhand Supplies order was delivered and signed for by A. Okafor at 13:12.
+
+If anything arrived damaged, reply within 14 days and we'll sort it out.
+
+Greenhand Supplies",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-020,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Your furniture delivery is booked
+Hi Priya,
+
+Your bookshelf delivery is booked for Thursday between 8 am and 12 pm. Two of our team will carry it to the room of your choice.
+
+Please make sure someone is home.
+
+Homeline",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-021,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Collect your parcel at the pickup point
+Hello Tom,
+
+Your parcel is ready to collect at the Riverside News pickup point on Market Street. Bring your ID. It will be kept for 7 days.
+
+CityExpress Couriers",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-022,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Your order arrived
+Hi Elena,
+
+Our courier reports that your Bloom Botanics order was delivered this afternoon.
+
+We'd love to hear what you think of the new face oil.
+
+Bloom Botanics",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-023,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Delivery attempt today
+Hi Arjun,
+
+Our driver tried to deliver your monitor today at 16:30 but nobody was home. We'll try again tomorrow at the same time.
+
+Voltline Electronics",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-024,en_syn_tx:delivery,,synthetic_english_email
+train,"Subject: Invoice INV-3307 from Kessler Design
+Dear Mr. Haddad,
+
+Please find attached invoice INV-3307 for the logo redesign project (1,200 EUR). Payment is due within 30 days by bank transfer, as in our agreement.
+
+Best regards,
+Anna Kessler",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-025,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Your receipt from Peakline Outdoor
+Hello,
+
+Thanks for your purchase. This is your receipt for order 77019: trail running shoes, 119.00 EUR, paid by card ending 4421.
+
+Keep this email for returns within 30 days.
+
+Peakline Outdoor",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-026,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Monthly invoice for October
+Hi Clara,
+
+Your October invoice for the coworking desk is attached: 180 EUR, which will be collected by direct debit on 5 November.
+
+The Loft Coworking",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-027,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Payment received - thank you
+Dear Ms. Varga,
+
+We confirm that we received your payment of 640 EUR for invoice 2024-118. Your account is fully paid.
+
+Thank you,
+Brightwater Accounting",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-028,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Invoice for your annual membership
+Hello Daniel,
+
+Attached is the invoice for your annual gym membership (420 EUR). As agreed, it will be paid in 12 monthly instalments.
+
+Core Fitness Club",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-029,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Receipt for your taxi ride
+Thanks for riding with Metro Cabs.
+
+Trip on 21 October from Central Station to Elm Road, 12.40 EUR, paid with your saved card.
+
+The full receipt is in the app under Trips.",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-030,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Credit note for returned item
+Hi Maya,
+
+We've received the returned mug and issued a credit note for 9.50 EUR. The refund will appear on your card within 5 working days.
+
+Clayworks Studio",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-031,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Quarterly invoice attached
+Dear finance team,
+
+Please find attached our invoice for Q3 cleaning services at your office (3 x 450 EUR). Let me know if you need it addressed to a different cost centre.
+
+Regards,
+Marta Silva
+Sparkle Facility Services",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-032,en_syn_tx:invoice,,synthetic_english_email
+train,"Subject: Your subscription renews soon
+Hi Noah,
+
+Your Streamwave Family plan renews on 2 December for 15.99 EUR per month. Nothing changes unless you update your plan in your account settings.
+
+Streamwave",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-033,en_syn_tx:account,,synthetic_english_email
+train,"Subject: Your monthly statement is available
+Dear customer,
+
+Your statement for October is now available in your Harbor Bank app under Documents. There is nothing you need to do.
+
+Harbor Bank",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-034,en_syn_tx:account,,synthetic_english_email
+train,"Subject: Your preferences were updated
+Hi Lena,
+
+We've saved your new email preferences: you'll now receive our newsletter once a month instead of weekly.
+
+Northwind Home",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-035,en_syn_tx:account,,synthetic_english_email
+train,"Subject: Your loyalty points summary
+Hello Ines,
+
+You earned 120 points with your last two purchases and now have 860 points in your Corner Pages account. Points can be used in store or online.
+
+Corner Pages Bookshop",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-036,en_syn_tx:account,,synthetic_english_email
+train,"Subject: Your storage plan usage
+Hi Arjun,
+
+This is your monthly summary: you are using 38 GB of your 100 GB Cloudbox plan. No action is needed.
+
+Cloudbox",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-037,en_syn_tx:account,,synthetic_english_email
+train,"Subject: Welcome to your new account
+Hi Jordan,
+
+Thanks for creating an OfficeHub business account. You can now save delivery addresses, see past orders and download invoices from your account page.
+
+OfficeHub customer team",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-038,en_syn_tx:account,,synthetic_english_email
+train,"Subject: Your address has been updated
+Dear Mr. Okafor,
+
+As you requested, we updated the delivery address on your Greenhand Supplies account to 14 Birch Lane. Future orders will go to this address.
+
+Greenhand Supplies",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-039,en_syn_tx:account,,synthetic_english_email
+train,"Subject: Your plan change is confirmed
+Hello Clara,
+
+Your mobile plan will change from Basic to Plus on your next billing date, 1 December. Your new monthly price will be 22 EUR.
+
+LinkMobile",ham,en,english_transactional_ham_synthetic_train.csv,EN-TX-HAM-040,en_syn_tx:account,,synthetic_english_email

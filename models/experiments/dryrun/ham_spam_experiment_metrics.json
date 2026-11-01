@@ -1,0 +1,114 @@
+{
+  "validation": {
+    "A": {
+      "n": 614,
+      "spam_precision": 0.9207920792079208,
+      "spam_recall": 0.9946524064171123,
+      "spam_f1": 0.9562982005141388,
+      "ham_precision": 0.9975728155339806,
+      "ham_recall": 0.9625292740046838,
+      "ham_f1": 0.9797377830750894,
+      "macro_f1": 0.9680179917946141,
+      "confusion": [
+        [
+          411,
+          16
+        ],
+        [
+          1,
+          186
+        ]
+      ]
+    },
+    "B": {
+      "n": 614,
+      "spam_precision": 0.9207920792079208,
+      "spam_recall": 0.9946524064171123,
+      "spam_f1": 0.9562982005141388,
+      "ham_precision": 0.9975728155339806,
+      "ham_recall": 0.9625292740046838,
+      "ham_f1": 0.9797377830750894,
+      "macro_f1": 0.9680179917946141,
+      "confusion": [
+        [
+          411,
+          16
+        ],
+        [
+          1,
+          186
+        ]
+      ]
+    }
+  },
+  "validation_unseen": {
+    "A": {
+      "n": 436,
+      "spam_precision": 0.937984496124031,
+      "spam_recall": 0.9918032786885246,
+      "spam_f1": 0.9641434262948207,
+      "ham_precision": 0.996742671009772,
+      "ham_recall": 0.9745222929936306,
+      "ham_f1": 0.9855072463768116,
+      "macro_f1": 0.9748253363358161,
+      "confusion": [
+        [
+          306,
+          8
+        ],
+        [
+          1,
+          121
+        ]
+      ]
+    },
+    "B": {
+      "n": 436,
+      "spam_precision": 0.937984496124031,
+      "spam_recall": 0.9918032786885246,
+      "spam_f1": 0.9641434262948207,
+      "ham_precision": 0.996742671009772,
+      "ham_recall": 0.9745222929936306,
+      "ham_f1": 0.9855072463768116,
+      "macro_f1": 0.9748253363358161,
+      "confusion": [
+        [
+          306,
+          8
+        ],
+        [
+          1,
+          121
+        ]
+      ]
+    },
+    "current model (suspicious read as spam)": {
+      "n": 436,
+      "spam_precision": 0.95,
+      "spam_recall": 0.9344262295081968,
+      "spam_f1": 0.9421487603305785,
+      "ham_precision": 0.9746835443037974,
+      "ham_recall": 0.9808917197452229,
+      "ham_f1": 0.9777777777777777,
+      "macro_f1": 0.9599632690541782,
+      "confusion": [
+        [
+          308,
+          6
+        ],
+        [
+          8,
+          114
+        ]
+      ]
+    }
+  },
+  "selected": "B",
+  "selection_reason": "B chosen: validation macro F1 0.9680 vs A 0.9680 (B within 0.01 of A or better; B relies less on date artifacts)",
+  "test": null,
+  "data_sha256": {
+    "train": "359c46a09b6777ffcbba73cdce4392e4d44c4693ffe46f85a3487b750cb5152a",
+    "validation": "df4c171a4e20453031f6b74c522fff78d41906cbb9a32de11652d6672a1dbaea",
+    "test": "41d5556eccae9a55a6c916722c8d2a98283ae9e0f81c424f2b7f4ac703431e78"
+  }
+}

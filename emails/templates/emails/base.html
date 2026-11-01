@@ -1,0 +1,18 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}MailSentra{% endblock %}</title>
+  <meta name="description" content="{% block description %}MailSentra is an email intelligence and security workspace for analyzing suspicious messages.{% endblock %}">
+  <meta name="theme-color" content="#241e1b">
+  <link rel="icon" href="{% static 'emails/img/favicon.png' %}" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="{% static 'emails/css/mailsentra.css' %}">
+  {% block scripts %}{% endblock %}
+</head>
+<body>
+  {% include "emails/partials/icons.html" %}
+  <a class="skip-link" href="#main">Skip to the analyzer</a>
+  {% block content %}{% endblock %}
+</body>
+</html>

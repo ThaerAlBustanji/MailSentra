@@ -1,0 +1,45 @@
+split,text,label,language,source,source_id,group_id,pair_id,source_type,is_synthetic,review_status,review_note,original_id
+train,"Subject: مرحبًا بك! خصم 15% على طلبك الأول
+مرحبًا،
+شكرًا لانضمامك إلى نشرة متجر الواحة. استمتع بخصم 15% على طلبك الأول عند الشراء بقيمة 150 ريالًا أو أكثر.
+استخدم الرمز WAHA15 عند الدفع. العرض ساري حتى نهاية الشهر وتطبق الشروط والأحكام.
+لإلغاء الاشتراك في رسائلنا الترويجية، اضغط على رابط إلغاء الاشتراك أسفل هذه الرسالة.",spam,ar,rewritten candidate,synthetic-ar-spam-0005-rw1,ar_promo:synthetic-ar-spam-0005,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0005 (original read as advice to check the store name and return policy); fictional business; review before training,synthetic-ar-spam-0005
+train,"Subject: هديتك بانتظارك: قسيمة بقيمة 50 ريالًا
+عميلنا العزيز،
+بمناسبة افتتاح فرعنا الجديد، نهديك قسيمة شراء بقيمة 50 ريالًا تُستخدم على أي مشتريات بقيمة 200 ريال أو أكثر في متاجر بيت الأناقة.
+أظهر هذه الرسالة عند الدفع في أي فرع، والعرض صالح حتى 30 من الشهر الجاري.
+لا ترغب في تلقي عروضنا؟ رد على هذه الرسالة بكلمة إلغاء.",spam,ar,rewritten candidate,synthetic-ar-spam-0016-rw1,ar_promo:synthetic-ar-spam-0016,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0016 (original read as warning not to share payment data and to verify the source); fictional business; review before training,synthetic-ar-spam-0016
+train,"Subject: عناية متكاملة لبشرتك بخصم 30%
+اكتشفي مجموعتنا الجديدة من منتجات العناية بالبشرة والشعر بخصم 30% لفترة محدودة.
+كريمات مرطبة، وزيوت طبيعية للشعر، وواقيات شمس بأسعار لا تُفوَّت.
+التوصيل مجاني للطلبات فوق 120 ريالًا.
+متجر نضارة - لإيقاف الرسائل الترويجية، أرسل كلمة إيقاف.",spam,ar,rewritten candidate,synthetic-ar-spam-0025-rw1,ar_promo:synthetic-ar-spam-0025,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0025 (original read as advice to verify the product source); fictional business; review before training,synthetic-ar-spam-0025
+train,"Subject: جرّب بث الأفلام مجانًا لمدة 14 يومًا
+مرحبًا،
+انضم إلى منصة سينما بلس واستمتع بآلاف الأفلام والمسلسلات مجانًا لمدة 14 يومًا.
+بعد انتهاء الفترة التجريبية يتجدد الاشتراك تلقائيًا بسعر 29 ريالًا شهريًا، ويمكنك الإلغاء في أي وقت من إعدادات حسابك.
+ابدأ تجربتك اليوم!
+لإلغاء الاشتراك في هذه الرسائل، اضغط على رابط إلغاء الاشتراك.",spam,ar,rewritten candidate,synthetic-ar-spam-0028-rw1,ar_promo:synthetic-ar-spam-0028,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0028 (original read as advice to check the trial end date and how to cancel); fictional business; review before training,synthetic-ar-spam-0028
+train,"Subject: أسعار الجملة على مستلزمات المطاعم
+إلى أصحاب المطاعم والمقاهي،
+تقدم شركة الإمداد الذهبي أسعار جملة خاصة على الأكواب الورقية وعلب التغليف ومستلزمات التنظيف عند طلب 50 كرتونًا أو أكثر.
+تواصل مع فريق المبيعات للحصول على عرض سعر مفصل، والتوصيل متاح لجميع المدن.
+إذا كنت لا ترغب في تلقي عروضنا، رد بكلمة إلغاء.",spam,ar,rewritten candidate,synthetic-ar-spam-0030-rw1,ar_promo:synthetic-ar-spam-0030,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0030 (original read as advice to request a written quote and verify delivery costs); fictional business; review before training,synthetic-ar-spam-0030
+train,"Subject: جدّد اشتراكك الآن ووفّر 25%
+عميلنا العزيز،
+خلال هذا الأسبوع فقط، يمكنك تجديد اشتراكك السنوي في نادي اللياقة الحديث بخصم 25%.
+يشمل الاشتراك الدخول إلى جميع الفروع والحصص الجماعية وجلسة تقييم مجانية مع مدرب.
+زر أقرب فرع للاستفادة من العرض.
+لإيقاف الرسائل الترويجية، رد بكلمة إيقاف.",spam,ar,rewritten candidate,synthetic-ar-spam-0035-rw1,ar_promo:synthetic-ar-spam-0035,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0035 (original read as advice to check the next renewal price and cancellation terms); fictional business; review before training,synthetic-ar-spam-0035
+train,"Subject: تخفيضات الإلكترونيات تصل إلى 40%
+لا تفوّت أسبوع الإلكترونيات في متجر تقنية!
+خصومات تصل إلى 40% على السماعات اللاسلكية والساعات الذكية وأجهزة الشحن المتنقلة.
+ضمان لمدة سنة على جميع الأجهزة، وتوصيل مجاني للطلبات فوق 300 ريال.
+العرض ساري حتى نفاد الكمية.
+لإلغاء الاشتراك في النشرة، اضغط على رابط إلغاء الاشتراك أسفل الرسالة.",spam,ar,rewritten candidate,synthetic-ar-spam-0044-rw1,ar_promo:synthetic-ar-spam-0044,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0044 (original read as advice to verify the warranty and the seller's source); fictional business; review before training,synthetic-ar-spam-0044
+train,"Subject: كود خصم خاص لطلبك الأول من تطبيقنا
+أهلًا بك في تطبيق سلة الخير!
+استخدم الكود FIRST20 لتحصل على خصم 20 ريالًا على أول طلب بقيمة 100 ريال أو أكثر.
+آلاف المنتجات الغذائية والمنزلية تصلك خلال ساعتين.
+الكود صالح لمدة 7 أيام من تاريخ هذه الرسالة.
+لإيقاف الإشعارات الترويجية، عدّل تفضيلات الرسائل في التطبيق.",spam,ar,rewritten candidate,synthetic-ar-spam-0047-rw1,ar_promo:synthetic-ar-spam-0047,,synthetic_email_rewritten,True,needs_review,synthetic rewrite of synthetic-ar-spam-0047 (original read as advice to check the store name before entering payment data); fictional business; review before training,synthetic-ar-spam-0047

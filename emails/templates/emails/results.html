@@ -1,0 +1,187 @@
+{% extends "emails/base.html" %}
+
+{% block title %}Analysis results · MailSentra{% endblock %}
+
+{% block content %}
+<div class="shell">
+  {% include "emails/partials/site_header.html" %}
+
+  <section class="hero hero--compact container" aria-labelledby="results-title">
+    <div class="hero__copy">
+      <a class="back-link" href="{% url 'emails:home' %}{% if email %}?edit=1{% endif %}">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>{% if email %}Edit email details{% else %}Back to email input{% endif %}
+      </a>
+      <p class="eyebrow">Trust every signal.</p>
+      <h1 class="hero__title" id="results-title">Email analysis results</h1>
+      <p class="hero__lead">The classification, confidence, explanation, and warning signals for the submitted email are shown on this page.</p>
+    </div>
+  </section>
+</div>
+
+<main class="workspace container" id="main">
+  {% if email %}
+  <div class="analyzer">
+    <div class="report">
+      {% if analysis %}
+      <div class="notice" role="status">
+        <svg class="icon notice__icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <div>
+          <p class="notice__title">Analyzed by {{ engine_label }} &middot; {{ analysis.model }}</p>
+          <p class="notice__text">AI-generated results can be wrong. Verify anything important before acting, and don&rsquo;t open links or attachments in a suspicious email.{% if analysis.body_truncated %} Only the first 15,000 characters of the body were analyzed.{% endif %}</p>
+        </div>
+      </div>
+      {% else %}
+      <div class="notice notice--pending" role="status">
+        <svg class="icon notice__icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <div>
+          <p class="notice__title">No analysis has been performed</p>
+          <p class="notice__text">No analysis result is available for this email. Nothing below is a verdict on this email.</p>
+        </div>
+      </div>
+      {% endif %}
+
+      <div class="report-sections">
+        <section class="report-card" aria-labelledby="classification-title">
+          <div class="report-card__head">
+            <span class="report-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield-alert"></use></svg></span>
+            <h2 class="report-card__title" id="classification-title">Classification</h2>
+            {% if not analysis %}<span class="badge badge--muted">Pending</span>{% endif %}
+          </div>
+          {% if analysis %}
+          <p class="report-card__value">
+            {% if analysis.classification == 'phishing' %}<span class="verdict verdict--phishing"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>Phishing</span>
+            {% elif analysis.classification == 'spam' %}<span class="verdict verdict--spam"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Spam</span>
+            {% elif analysis.classification == 'ham' %}<span class="verdict verdict--ham"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Legitimate (ham)</span>
+            {% else %}<span class="verdict verdict--uncertain"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>Uncertain</span>{% endif %}
+          </p>
+          <p class="report-card__text">
+            {% if analysis.classification == 'phishing' %}The message appears designed to steal credentials, money, or personal data.
+            {% elif analysis.classification == 'spam' %}The message appears to be unsolicited bulk or promotional content.
+            {% elif analysis.classification == 'ham' %}The message appears to be legitimate.
+            {% else %}There wasn&rsquo;t enough evidence to classify the message confidently.{% endif %}
+          </p>
+          {% else %}
+          <p class="report-card__value"><span class="placeholder-pill">Not analyzed</span></p>
+          <p class="report-card__text">Whether the email appears legitimate, spam, or phishing will appear here.</p>
+          {% endif %}
+        </section>
+
+        <section class="report-card" aria-labelledby="confidence-title">
+          <div class="report-card__head">
+            <span class="report-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-gauge"></use></svg></span>
+            <h2 class="report-card__title" id="confidence-title">Confidence</h2>
+            {% if not analysis %}<span class="badge badge--muted">Pending</span>{% endif %}
+          </div>
+          {% if analysis %}
+          <p class="report-card__value"><span class="placeholder-pill">Not available</span></p>
+          <p class="report-card__text">The model doesn&rsquo;t provide a calibrated confidence score, so MailSentra doesn&rsquo;t show one rather than guess.</p>
+          {% else %}
+          <div class="report-card__value meter">
+            <span class="meter__track" aria-hidden="true"><span class="meter__fill"></span></span>
+            <span class="meter__value"><span aria-hidden="true">&mdash;</span><span class="visually-hidden">No score yet</span></span>
+          </div>
+          <p class="report-card__text">How certain the analysis is about its classification will appear here.</p>
+          {% endif %}
+        </section>
+
+        <section class="report-card" aria-labelledby="explanation-title">
+          <div class="report-card__head">
+            <span class="report-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-info"></use></svg></span>
+            <h2 class="report-card__title" id="explanation-title">Explanation</h2>
+            {% if not analysis %}<span class="badge badge--muted">Pending</span>{% endif %}
+          </div>
+          {% if analysis %}
+          <p class="report-card__body">{{ analysis.explanation }}</p>
+          {% else %}
+          <p class="report-card__text">A plain-language explanation of the verdict will appear here once analysis is implemented.</p>
+          {% endif %}
+        </section>
+
+        <section class="report-card" aria-labelledby="signals-title">
+          <div class="report-card__head">
+            <span class="report-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"></use></svg></span>
+            <h2 class="report-card__title" id="signals-title">Warning signals</h2>
+            {% if not analysis %}<span class="badge badge--muted">Pending</span>{% endif %}
+          </div>
+          {% if analysis %}
+            {% if analysis.warning_signals %}
+            <ul class="signal-list">
+              {% for signal in analysis.warning_signals %}<li><svg class="icon" aria-hidden="true"><use href="#i-alert-circle"></use></svg><span>{{ signal }}</span></li>{% endfor %}
+            </ul>
+            {% else %}
+            <p class="report-card__text">No specific warning signals were reported.</p>
+            {% endif %}
+          {% else %}
+          <p class="report-card__text">Specific warning signals, such as suspicious links or sender mismatches, will be listed here.</p>
+          {% endif %}
+        </section>
+      </div>
+
+      <div class="report__actions">
+        <a class="btn btn--secondary" href="{% url 'emails:home' %}?edit=1">
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>Edit email details
+        </a>
+        <a class="btn btn--ghost" href="{% url 'emails:home' %}">Analyze another email</a>
+      </div>
+    </div>
+
+    <aside class="result" aria-labelledby="submitted-title">
+      <div class="result__head">
+        <h2 class="result__title" id="submitted-title">Submitted email</h2>
+        <span class="result__state">{{ engine_label }}</span>
+      </div>
+
+      <section class="preview" aria-label="Submitted email details">
+        <dl class="preview__meta preview__meta--flush">
+          <div class="preview__row">
+            <dt>From</dt>
+            <dd>{% if email.sender %}{{ email.sender }}{% else %}<span class="preview__missing">Not provided</span>{% endif %}</dd>
+          </div>
+          <div class="preview__row">
+            <dt>Subject</dt>
+            <dd>{% if email.subject %}{{ email.subject }}{% else %}<span class="preview__missing">Not provided</span>{% endif %}</dd>
+          </div>
+          <div class="preview__row">
+            <dt>Source</dt>
+            <dd>{{ email.source|default:"Entered manually" }}</dd>
+          </div>
+          {% if email.attachments %}
+          <div class="preview__row">
+            <dt>Attachments</dt>
+            <dd>
+              <span class="preview__missing">{{ email.attachments|length }} listed, not opened or sent</span>
+              <ul class="preview__attachments">
+                {% for name in email.attachments %}<li><svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg><span>{{ name }}</span></li>{% endfor %}
+              </ul>
+            </dd>
+          </div>
+          {% endif %}
+        </dl>
+
+        <div class="preview__body-head">
+          <span class="preview__label" id="submitted-body-label">Body</span>
+        </div>
+        <pre class="preview__body" tabindex="0" aria-labelledby="submitted-body-label">{{ body_preview }}</pre>
+        {% if body_truncated %}<p class="preview__hint">Showing the first 20,000 characters.</p>{% endif %}
+      </section>
+
+      <p class="next-step">
+        <svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg>
+        <span>These details are held in server memory for up to {{ ttl_minutes }} minutes and are never saved to disk or a database.</span>
+      </p>
+    </aside>
+  </div>
+  {% else %}
+  <div class="analyzer analyzer--single">
+    <div class="report report--empty">
+      <span class="result__empty-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
+      <h2 class="report-empty__title">No email to show</h2>
+      <p class="report-empty__text">Submit an email from the input page first. Submitted details are held in memory for {{ ttl_minutes }} minutes only, so they may have expired.</p>
+      <a class="btn btn--primary" href="{% url 'emails:home' %}">Go to email input<svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+    </div>
+  </div>
+  {% endif %}
+</main>
+
+{% include "emails/partials/site_footer.html" %}
+{% endblock %}

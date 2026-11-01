@@ -1,0 +1,17 @@
+split,text,label,language,source,source_id,group_id,pair_id,source_type,is_synthetic,review_status,review_note,original_id
+train,"Subject: عرض ترويجي لفترة محدودة
+نقدم خصماً على منتجات مختارة حتى نهاية الأسبوع. راجع السعر النهائي وشروط التوصيل والإرجاع قبل إتمام الطلب.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0001,ar_promo:synthetic-ar-spam-0001,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0001
+train,"Subject: تصفية مخزون
+بدأت تخفيضات على منتجات مختارة حتى نفاد الكمية. راجع السعر النهائي وتكاليف الشحن قبل الشراء.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0009,ar_promo:synthetic-ar-spam-0009,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0009
+train,"Subject: عرض باقة إنترنت
+عرض ترويجي على باقة إضافية بسعر خاص لفترة محدودة. اقرأ شروط التجديد والاستهلاك قبل التفعيل.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0013,ar_promo:synthetic-ar-spam-0013,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0013
+train,"Subject: خصم موسمي على الملابس
+تتوفر تخفيضات على مجموعة من الملابس لفترة محدودة، مع اختلاف المقاسات والكميات. راجع سياسة الاستبدال قبل الطلب.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0020,ar_promo:synthetic-ar-spam-0020,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0020
+train,"Subject: خصم على تذاكر السفر
+أسعار مخفضة لوجهات محددة ضمن حملة مؤقتة. اقرأ شروط الحجز والأمتعة والإلغاء قبل الدفع.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0033,ar_promo:synthetic-ar-spam-0033,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0033
+train,"Subject: عرض على مستلزمات المكتب
+أسعار خاصة على مستلزمات المكتب عند طلب كمية معينة. راجع عرض السعر وشروط التوريد قبل الشراء.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0038,ar_promo:synthetic-ar-spam-0038,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0038
+train,"Subject: عرض موسمي للأعضاء
+خصم خاص للعملاء الحاليين على تجديد العضوية. اقرأ التكلفة الكاملة وشروط التجديد قبل الموافقة.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0041,ar_promo:synthetic-ar-spam-0041,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0041
+train,"Subject: عرض خاص على مستلزمات المنزل
+خصومات على منتجات منزلية مختارة حتى نهاية الحملة. قد تتغير الكميات والأسعار، وتطبق شروط الإرجاع المعتادة.",spam,ar,arabic_synthetic_spam_emails (1).csv,synthetic-ar-spam-0050,ar_promo:synthetic-ar-spam-0050,,synthetic_email,True,needs_review,synthetic source row kept unchanged; genuine promotional wording; review before training,synthetic-ar-spam-0050

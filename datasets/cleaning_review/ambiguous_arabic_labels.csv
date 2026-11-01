@@ -1,0 +1,35 @@
+﻿original_line,label,label_review,source_type,split,is_synthetic,synthetic_id,subject
+502,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,المساعدة التجارية العاجلة والشراكة
+503,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,صديقي العزيز
+504,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,من جلالة الملك  حاكم تاج مملكة إليم
+505,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,يوم جيد عزيزي
+506,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,من
+507,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,يرجى الانتباه
+508,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,test,no,,مرحبا اعز واحد
+509,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,
+510,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,
+511,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,test,no,,
+512,spam,deceptive mapped to spam; content is fraud/phishing-style; source file missing,real_candidate_dataset,train,no,,
+513,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+514,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+515,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+516,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+517,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+518,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+519,ham,source file missing; label cannot be verified,real_candidate_dataset,test,no,,
+520,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+521,ham,source file missing; label cannot be verified,real_candidate_dataset,test,no,,
+522,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+523,ham,source file missing; label cannot be verified,real_candidate_dataset,train,no,,
+764,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-002,تحديث الحساب العاجل
+766,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-004,استرداد أموال
+768,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-006,تحقق من كلمة المرور
+770,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-008,طرد بريدي متعذر
+771,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-009,ربح نقدي سريع
+772,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-010,تنبيه مصرفي مزيف
+774,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-012,تحديث الحساب العاجل
+776,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,test,yes,AR-SPAM-014,استرداد أموال
+778,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-016,تحقق من كلمة المرور
+780,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-018,طرد بريدي متعذر
+781,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,train,yes,AR-SPAM-019,ربح نقدي سريع
+782,spam,phishing-style content (credential/identity/bank request) labelled spam,synthetic_template,test,yes,AR-SPAM-020,تنبيه مصرفي مزيف

@@ -1,0 +1,802 @@
+﻿original_line,reason,label,language,split,source_type
+2,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+3,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+4,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+5,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+6,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+7,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+9,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+10,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+11,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+12,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+14,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+15,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+17,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+18,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+19,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+20,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+22,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+23,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+24,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+27,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+28,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+29,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+31,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+32,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+33,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+35,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+37,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+38,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+39,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+40,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+41,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+42,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+43,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+44,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+45,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+46,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+47,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+48,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+50,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+51,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+52,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+54,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+55,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+56,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+57,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+59,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+60,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+63,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+64,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+65,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+66,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+67,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+68,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+69,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+70,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+71,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+72,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+74,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+75,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+76,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+77,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+78,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+79,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+81,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+82,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+84,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+85,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+86,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+87,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+88,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+89,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+90,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+91,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+92,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+93,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+95,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+96,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+97,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+98,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+99,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+100,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+103,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+104,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+105,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+106,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+107,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+108,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+111,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+113,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+115,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+116,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+117,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+118,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+119,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+120,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+121,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+122,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+123,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+124,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+126,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+127,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+128,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+129,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+130,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+131,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+132,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+134,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+135,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+136,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+137,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+138,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+140,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+141,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+142,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+143,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+145,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+146,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+147,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+148,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+149,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+150,empty body,ham,en,train,real_public_dataset
+152,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+153,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+154,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+155,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+156,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+157,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+158,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+159,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+160,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+161,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+162,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+163,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+164,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+165,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+166,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+167,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+168,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+170,invalid body (no letters),ham,en,train,real_public_dataset
+171,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+172,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+173,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+174,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+175,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+177,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+178,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+179,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+181,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+183,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+184,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+187,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+189,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+190,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+191,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+192,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+193,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+194,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+195,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+196,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+197,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+198,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+199,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+201,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+202,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+203,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+204,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+205,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+206,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+207,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+208,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+210,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+211,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+213,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+214,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+215,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+217,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+218,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+220,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+221,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+222,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+223,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+224,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+225,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+226,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+227,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+228,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+229,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+231,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+232,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+233,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+234,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+236,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+237,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+238,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+239,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+240,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+241,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+242,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+243,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+244,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+245,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+246,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+247,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+248,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+250,English overlap with final_email_* splits (normalized text),ham,en,train,real_public_dataset
+251,English overlap with final_email_* splits (normalized text),ham,en,test,real_public_dataset
+252,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+253,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+254,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+255,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+256,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+259,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+260,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+262,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+263,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+264,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+265,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+267,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+268,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+269,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+270,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+271,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+272,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+273,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+274,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+275,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+276,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+277,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+278,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+279,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+280,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+281,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+282,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+283,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+284,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+286,empty body,spam,en,train,real_public_dataset
+287,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+288,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+289,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+290,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+291,empty body,spam,en,train,real_public_dataset
+292,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+293,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+294,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+295,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+296,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+297,empty body,spam,en,train,real_public_dataset
+298,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+299,empty body,spam,en,train,real_public_dataset
+300,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+301,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+302,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+303,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+304,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+305,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+306,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+307,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+308,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+309,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+310,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+311,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+312,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+313,empty body,spam,en,train,real_public_dataset
+314,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+315,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+316,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+317,empty body,spam,en,train,real_public_dataset
+319,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+320,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+321,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+322,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+323,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+325,invalid body (no letters),spam,en,train,real_public_dataset
+327,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+328,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+329,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+330,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+332,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+333,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+334,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+335,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+336,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+337,empty body,spam,en,train,real_public_dataset
+338,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+339,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+340,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+342,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+343,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+344,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+345,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+346,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+347,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+349,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+350,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+351,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+352,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+353,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+354,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+355,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+356,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+357,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+358,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+359,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+360,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+361,empty body,spam,en,train,real_public_dataset
+362,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+363,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+364,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+365,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+366,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+367,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+368,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+369,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+370,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+371,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+372,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+373,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+374,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+375,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+376,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+377,empty body,spam,en,train,real_public_dataset
+378,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+379,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+380,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+381,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+382,empty body,spam,en,train,real_public_dataset
+383,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+384,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+385,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+386,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+387,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+388,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+389,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+390,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+391,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+393,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+394,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+395,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+396,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+398,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+399,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+400,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+401,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+402,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+403,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+404,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+405,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+406,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+407,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+408,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+409,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+410,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+413,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+414,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+415,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+416,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+417,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+418,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+419,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+420,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+421,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+422,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+423,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+424,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+425,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+426,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+427,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+428,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+429,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+430,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+431,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+432,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+433,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+434,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+435,invalid body (no letters),spam,en,train,real_public_dataset
+436,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+437,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+438,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+439,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+440,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+441,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+442,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+443,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+445,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+446,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+447,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+448,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+450,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+452,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+453,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+454,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+455,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+457,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+459,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+460,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+461,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+462,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+463,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+464,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+466,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+467,empty body,spam,en,train,real_public_dataset
+468,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+469,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+470,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+471,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+472,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+473,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+475,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+476,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+477,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+480,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+481,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+482,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+483,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+485,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+486,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+487,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+488,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+489,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+490,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+491,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+492,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+493,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+494,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+495,empty body,spam,en,test,real_public_dataset
+496,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+497,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+498,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+499,English overlap with final_email_* splits (normalized text),spam,en,test,real_public_dataset
+500,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+501,English overlap with final_email_* splits (normalized text),spam,en,train,real_public_dataset
+546,exact duplicate of line 526,ham,ar,test,synthetic_template
+547,exact duplicate of line 527,ham,ar,train,synthetic_template
+549,exact duplicate of line 529,ham,ar,test,synthetic_template
+550,exact duplicate of line 530,ham,ar,train,synthetic_template
+551,exact duplicate of line 531,ham,ar,test,synthetic_template
+553,exact duplicate of line 533,ham,ar,train,synthetic_template
+556,exact duplicate of line 536,ham,ar,test,synthetic_template
+557,exact duplicate of line 537,ham,ar,train,synthetic_template
+559,exact duplicate of line 539,ham,ar,test,synthetic_template
+560,exact duplicate of line 540,ham,ar,test,synthetic_template
+561,exact duplicate of line 541,ham,ar,train,synthetic_template
+563,exact duplicate of line 543,ham,ar,train,synthetic_template
+566,exact duplicate of line 526,ham,ar,train,synthetic_template
+567,exact duplicate of line 527,ham,ar,train,synthetic_template
+569,exact duplicate of line 529,ham,ar,train,synthetic_template
+570,exact duplicate of line 530,ham,ar,train,synthetic_template
+571,exact duplicate of line 531,ham,ar,test,synthetic_template
+573,exact duplicate of line 533,ham,ar,test,synthetic_template
+576,exact duplicate of line 536,ham,ar,train,synthetic_template
+577,exact duplicate of line 537,ham,ar,train,synthetic_template
+579,exact duplicate of line 539,ham,ar,test,synthetic_template
+580,exact duplicate of line 540,ham,ar,train,synthetic_template
+581,exact duplicate of line 541,ham,ar,train,synthetic_template
+583,exact duplicate of line 543,ham,ar,train,synthetic_template
+586,exact duplicate of line 526,ham,ar,train,synthetic_template
+587,exact duplicate of line 527,ham,ar,train,synthetic_template
+589,exact duplicate of line 529,ham,ar,train,synthetic_template
+590,exact duplicate of line 530,ham,ar,train,synthetic_template
+591,exact duplicate of line 531,ham,ar,train,synthetic_template
+593,exact duplicate of line 533,ham,ar,train,synthetic_template
+596,exact duplicate of line 536,ham,ar,train,synthetic_template
+597,exact duplicate of line 537,ham,ar,test,synthetic_template
+599,exact duplicate of line 539,ham,ar,test,synthetic_template
+600,exact duplicate of line 540,ham,ar,train,synthetic_template
+601,exact duplicate of line 541,ham,ar,train,synthetic_template
+603,exact duplicate of line 543,ham,ar,test,synthetic_template
+606,exact duplicate of line 526,ham,ar,train,synthetic_template
+607,exact duplicate of line 527,ham,ar,train,synthetic_template
+609,exact duplicate of line 529,ham,ar,train,synthetic_template
+610,exact duplicate of line 530,ham,ar,train,synthetic_template
+611,exact duplicate of line 531,ham,ar,train,synthetic_template
+613,exact duplicate of line 533,ham,ar,train,synthetic_template
+616,exact duplicate of line 536,ham,ar,train,synthetic_template
+617,exact duplicate of line 537,ham,ar,train,synthetic_template
+619,exact duplicate of line 539,ham,ar,test,synthetic_template
+620,exact duplicate of line 540,ham,ar,test,synthetic_template
+621,exact duplicate of line 541,ham,ar,train,synthetic_template
+623,exact duplicate of line 543,ham,ar,train,synthetic_template
+626,exact duplicate of line 526,ham,ar,train,synthetic_template
+627,exact duplicate of line 527,ham,ar,train,synthetic_template
+629,exact duplicate of line 529,ham,ar,test,synthetic_template
+630,exact duplicate of line 530,ham,ar,train,synthetic_template
+631,exact duplicate of line 531,ham,ar,train,synthetic_template
+633,exact duplicate of line 533,ham,ar,test,synthetic_template
+636,exact duplicate of line 536,ham,ar,test,synthetic_template
+637,exact duplicate of line 537,ham,ar,train,synthetic_template
+639,exact duplicate of line 539,ham,ar,train,synthetic_template
+640,exact duplicate of line 540,ham,ar,test,synthetic_template
+641,exact duplicate of line 541,ham,ar,train,synthetic_template
+643,exact duplicate of line 543,ham,ar,train,synthetic_template
+646,exact duplicate of line 526,ham,ar,train,synthetic_template
+647,exact duplicate of line 527,ham,ar,train,synthetic_template
+649,exact duplicate of line 529,ham,ar,train,synthetic_template
+650,exact duplicate of line 530,ham,ar,train,synthetic_template
+651,exact duplicate of line 531,ham,ar,train,synthetic_template
+653,exact duplicate of line 533,ham,ar,train,synthetic_template
+656,exact duplicate of line 536,ham,ar,train,synthetic_template
+657,exact duplicate of line 537,ham,ar,train,synthetic_template
+659,exact duplicate of line 539,ham,ar,test,synthetic_template
+660,exact duplicate of line 540,ham,ar,train,synthetic_template
+661,exact duplicate of line 541,ham,ar,test,synthetic_template
+663,exact duplicate of line 543,ham,ar,train,synthetic_template
+664,exact duplicate of line 524,ham,ar,train,synthetic_template
+666,exact duplicate of line 526,ham,ar,train,synthetic_template
+667,exact duplicate of line 527,ham,ar,train,synthetic_template
+668,exact duplicate of line 528,ham,ar,train,synthetic_template
+669,exact duplicate of line 529,ham,ar,train,synthetic_template
+670,exact duplicate of line 530,ham,ar,train,synthetic_template
+671,exact duplicate of line 531,ham,ar,train,synthetic_template
+673,exact duplicate of line 533,ham,ar,train,synthetic_template
+674,exact duplicate of line 534,ham,ar,train,synthetic_template
+676,exact duplicate of line 536,ham,ar,test,synthetic_template
+677,exact duplicate of line 537,ham,ar,train,synthetic_template
+678,exact duplicate of line 538,ham,ar,train,synthetic_template
+679,exact duplicate of line 539,ham,ar,train,synthetic_template
+680,exact duplicate of line 540,ham,ar,train,synthetic_template
+681,exact duplicate of line 541,ham,ar,test,synthetic_template
+683,exact duplicate of line 543,ham,ar,test,synthetic_template
+684,exact duplicate of line 544,ham,ar,train,synthetic_template
+686,exact duplicate of line 526,ham,ar,train,synthetic_template
+687,exact duplicate of line 527,ham,ar,train,synthetic_template
+688,exact duplicate of line 548,ham,ar,train,synthetic_template
+689,exact duplicate of line 529,ham,ar,test,synthetic_template
+690,exact duplicate of line 530,ham,ar,train,synthetic_template
+691,exact duplicate of line 531,ham,ar,train,synthetic_template
+693,exact duplicate of line 533,ham,ar,train,synthetic_template
+694,exact duplicate of line 554,ham,ar,train,synthetic_template
+696,exact duplicate of line 536,ham,ar,train,synthetic_template
+697,exact duplicate of line 537,ham,ar,train,synthetic_template
+698,exact duplicate of line 558,ham,ar,train,synthetic_template
+699,exact duplicate of line 539,ham,ar,train,synthetic_template
+700,exact duplicate of line 540,ham,ar,train,synthetic_template
+701,exact duplicate of line 541,ham,ar,train,synthetic_template
+703,exact duplicate of line 543,ham,ar,train,synthetic_template
+704,exact duplicate of line 564,ham,ar,train,synthetic_template
+706,exact duplicate of line 526,ham,ar,test,synthetic_template
+707,exact duplicate of line 527,ham,ar,train,synthetic_template
+708,exact duplicate of line 568,ham,ar,train,synthetic_template
+709,exact duplicate of line 529,ham,ar,train,synthetic_template
+710,exact duplicate of line 530,ham,ar,train,synthetic_template
+711,exact duplicate of line 531,ham,ar,train,synthetic_template
+713,exact duplicate of line 533,ham,ar,train,synthetic_template
+714,exact duplicate of line 574,ham,ar,train,synthetic_template
+716,exact duplicate of line 536,ham,ar,test,synthetic_template
+717,exact duplicate of line 537,ham,ar,train,synthetic_template
+718,exact duplicate of line 578,ham,ar,train,synthetic_template
+719,exact duplicate of line 539,ham,ar,train,synthetic_template
+720,exact duplicate of line 540,ham,ar,train,synthetic_template
+721,exact duplicate of line 541,ham,ar,train,synthetic_template
+723,exact duplicate of line 543,ham,ar,train,synthetic_template
+724,exact duplicate of line 584,ham,ar,train,synthetic_template
+726,exact duplicate of line 526,ham,ar,train,synthetic_template
+727,exact duplicate of line 527,ham,ar,train,synthetic_template
+728,exact duplicate of line 588,ham,ar,train,synthetic_template
+729,exact duplicate of line 529,ham,ar,test,synthetic_template
+730,exact duplicate of line 530,ham,ar,train,synthetic_template
+731,exact duplicate of line 531,ham,ar,test,synthetic_template
+733,exact duplicate of line 533,ham,ar,test,synthetic_template
+734,exact duplicate of line 594,ham,ar,train,synthetic_template
+736,exact duplicate of line 536,ham,ar,train,synthetic_template
+737,exact duplicate of line 537,ham,ar,train,synthetic_template
+738,exact duplicate of line 598,ham,ar,train,synthetic_template
+739,exact duplicate of line 539,ham,ar,train,synthetic_template
+740,exact duplicate of line 540,ham,ar,train,synthetic_template
+741,exact duplicate of line 541,ham,ar,train,synthetic_template
+743,exact duplicate of line 543,ham,ar,test,synthetic_template
+744,exact duplicate of line 604,ham,ar,train,synthetic_template
+746,exact duplicate of line 526,ham,ar,train,synthetic_template
+747,exact duplicate of line 527,ham,ar,train,synthetic_template
+748,exact duplicate of line 608,ham,ar,test,synthetic_template
+749,exact duplicate of line 529,ham,ar,train,synthetic_template
+750,exact duplicate of line 530,ham,ar,train,synthetic_template
+751,exact duplicate of line 531,ham,ar,train,synthetic_template
+753,exact duplicate of line 533,ham,ar,train,synthetic_template
+754,exact duplicate of line 614,ham,ar,train,synthetic_template
+756,exact duplicate of line 536,ham,ar,train,synthetic_template
+757,exact duplicate of line 537,ham,ar,train,synthetic_template
+758,exact duplicate of line 618,ham,ar,train,synthetic_template
+759,exact duplicate of line 539,ham,ar,train,synthetic_template
+760,exact duplicate of line 540,ham,ar,train,synthetic_template
+761,exact duplicate of line 541,ham,ar,train,synthetic_template
+783,exact duplicate of line 763,spam,ar,train,synthetic_template
+784,exact duplicate of line 764,spam,ar,train,synthetic_template
+785,exact duplicate of line 765,spam,ar,test,synthetic_template
+786,exact duplicate of line 766,spam,ar,train,synthetic_template
+787,exact duplicate of line 767,spam,ar,train,synthetic_template
+788,exact duplicate of line 768,spam,ar,train,synthetic_template
+789,exact duplicate of line 769,spam,ar,train,synthetic_template
+790,exact duplicate of line 770,spam,ar,train,synthetic_template
+791,exact duplicate of line 771,spam,ar,train,synthetic_template
+792,exact duplicate of line 772,spam,ar,test,synthetic_template
+793,exact duplicate of line 773,spam,ar,train,synthetic_template
+794,exact duplicate of line 774,spam,ar,train,synthetic_template
+795,exact duplicate of line 775,spam,ar,test,synthetic_template
+796,exact duplicate of line 776,spam,ar,train,synthetic_template
+797,exact duplicate of line 777,spam,ar,train,synthetic_template
+798,exact duplicate of line 778,spam,ar,train,synthetic_template
+799,exact duplicate of line 779,spam,ar,train,synthetic_template
+800,exact duplicate of line 780,spam,ar,train,synthetic_template
+801,exact duplicate of line 781,spam,ar,test,synthetic_template
+802,exact duplicate of line 782,spam,ar,train,synthetic_template
+803,exact duplicate of line 763,spam,ar,train,synthetic_template
+804,exact duplicate of line 764,spam,ar,train,synthetic_template
+805,exact duplicate of line 765,spam,ar,train,synthetic_template
+806,exact duplicate of line 766,spam,ar,test,synthetic_template
+807,exact duplicate of line 767,spam,ar,train,synthetic_template
+808,exact duplicate of line 768,spam,ar,train,synthetic_template
+809,exact duplicate of line 769,spam,ar,test,synthetic_template
+810,exact duplicate of line 770,spam,ar,train,synthetic_template
+811,exact duplicate of line 771,spam,ar,train,synthetic_template
+812,exact duplicate of line 772,spam,ar,train,synthetic_template
+813,exact duplicate of line 773,spam,ar,test,synthetic_template
+814,exact duplicate of line 774,spam,ar,train,synthetic_template
+815,exact duplicate of line 775,spam,ar,test,synthetic_template
+816,exact duplicate of line 776,spam,ar,test,synthetic_template
+817,exact duplicate of line 777,spam,ar,train,synthetic_template
+818,exact duplicate of line 778,spam,ar,train,synthetic_template
+819,exact duplicate of line 779,spam,ar,train,synthetic_template
+820,exact duplicate of line 780,spam,ar,train,synthetic_template
+821,exact duplicate of line 781,spam,ar,train,synthetic_template
+822,exact duplicate of line 782,spam,ar,test,synthetic_template
+823,exact duplicate of line 763,spam,ar,train,synthetic_template
+824,exact duplicate of line 764,spam,ar,train,synthetic_template
+825,exact duplicate of line 765,spam,ar,test,synthetic_template
+826,exact duplicate of line 766,spam,ar,train,synthetic_template
+827,exact duplicate of line 767,spam,ar,train,synthetic_template
+828,exact duplicate of line 768,spam,ar,train,synthetic_template
+829,exact duplicate of line 769,spam,ar,train,synthetic_template
+830,exact duplicate of line 770,spam,ar,train,synthetic_template
+831,exact duplicate of line 771,spam,ar,train,synthetic_template
+832,exact duplicate of line 772,spam,ar,test,synthetic_template
+833,exact duplicate of line 773,spam,ar,train,synthetic_template
+834,exact duplicate of line 774,spam,ar,train,synthetic_template
+835,exact duplicate of line 775,spam,ar,train,synthetic_template
+836,exact duplicate of line 776,spam,ar,train,synthetic_template
+837,exact duplicate of line 777,spam,ar,test,synthetic_template
+838,exact duplicate of line 778,spam,ar,train,synthetic_template
+839,exact duplicate of line 779,spam,ar,train,synthetic_template
+840,exact duplicate of line 780,spam,ar,train,synthetic_template
+841,exact duplicate of line 781,spam,ar,train,synthetic_template
+842,exact duplicate of line 782,spam,ar,train,synthetic_template
+843,exact duplicate of line 763,spam,ar,train,synthetic_template
+844,exact duplicate of line 764,spam,ar,train,synthetic_template
+845,exact duplicate of line 765,spam,ar,test,synthetic_template
+846,exact duplicate of line 766,spam,ar,train,synthetic_template
+847,exact duplicate of line 767,spam,ar,train,synthetic_template
+848,exact duplicate of line 768,spam,ar,train,synthetic_template
+849,exact duplicate of line 769,spam,ar,train,synthetic_template
+850,exact duplicate of line 770,spam,ar,train,synthetic_template
+851,exact duplicate of line 771,spam,ar,test,synthetic_template
+852,exact duplicate of line 772,spam,ar,train,synthetic_template
+853,exact duplicate of line 773,spam,ar,train,synthetic_template
+854,exact duplicate of line 774,spam,ar,train,synthetic_template
+855,exact duplicate of line 775,spam,ar,train,synthetic_template
+856,exact duplicate of line 776,spam,ar,test,synthetic_template
+857,exact duplicate of line 777,spam,ar,test,synthetic_template
+858,exact duplicate of line 778,spam,ar,train,synthetic_template
+859,exact duplicate of line 779,spam,ar,train,synthetic_template
+860,exact duplicate of line 780,spam,ar,train,synthetic_template
+861,exact duplicate of line 781,spam,ar,train,synthetic_template
+862,exact duplicate of line 782,spam,ar,train,synthetic_template
+863,exact duplicate of line 763,spam,ar,train,synthetic_template
+864,exact duplicate of line 764,spam,ar,train,synthetic_template
+865,exact duplicate of line 765,spam,ar,train,synthetic_template
+866,exact duplicate of line 766,spam,ar,train,synthetic_template
+867,exact duplicate of line 767,spam,ar,train,synthetic_template
+868,exact duplicate of line 768,spam,ar,train,synthetic_template
+869,exact duplicate of line 769,spam,ar,train,synthetic_template
+870,exact duplicate of line 770,spam,ar,train,synthetic_template
+871,exact duplicate of line 771,spam,ar,train,synthetic_template
+872,exact duplicate of line 772,spam,ar,train,synthetic_template
+873,exact duplicate of line 773,spam,ar,test,synthetic_template
+874,exact duplicate of line 774,spam,ar,train,synthetic_template
+875,exact duplicate of line 775,spam,ar,train,synthetic_template
+876,exact duplicate of line 776,spam,ar,train,synthetic_template
+877,exact duplicate of line 777,spam,ar,test,synthetic_template
+878,exact duplicate of line 778,spam,ar,test,synthetic_template
+879,exact duplicate of line 779,spam,ar,train,synthetic_template
+880,exact duplicate of line 780,spam,ar,test,synthetic_template
+881,exact duplicate of line 781,spam,ar,train,synthetic_template
+882,exact duplicate of line 782,spam,ar,train,synthetic_template
+883,exact duplicate of line 763,spam,ar,test,synthetic_template
+884,exact duplicate of line 764,spam,ar,train,synthetic_template
+885,exact duplicate of line 765,spam,ar,test,synthetic_template
+886,exact duplicate of line 766,spam,ar,train,synthetic_template
+887,exact duplicate of line 767,spam,ar,train,synthetic_template
+888,exact duplicate of line 768,spam,ar,test,synthetic_template
+889,exact duplicate of line 769,spam,ar,train,synthetic_template
+890,exact duplicate of line 770,spam,ar,train,synthetic_template
+891,exact duplicate of line 771,spam,ar,train,synthetic_template
+892,exact duplicate of line 772,spam,ar,train,synthetic_template
+893,exact duplicate of line 773,spam,ar,train,synthetic_template
+894,exact duplicate of line 774,spam,ar,train,synthetic_template
+895,exact duplicate of line 775,spam,ar,train,synthetic_template
+896,exact duplicate of line 776,spam,ar,train,synthetic_template
+897,exact duplicate of line 777,spam,ar,train,synthetic_template
+898,exact duplicate of line 778,spam,ar,train,synthetic_template
+899,exact duplicate of line 779,spam,ar,train,synthetic_template
+900,exact duplicate of line 780,spam,ar,test,synthetic_template
+901,exact duplicate of line 781,spam,ar,test,synthetic_template
+902,exact duplicate of line 782,spam,ar,train,synthetic_template
+903,exact duplicate of line 763,spam,ar,train,synthetic_template
+904,exact duplicate of line 764,spam,ar,train,synthetic_template
+905,exact duplicate of line 765,spam,ar,train,synthetic_template
+906,exact duplicate of line 766,spam,ar,train,synthetic_template
+907,exact duplicate of line 767,spam,ar,train,synthetic_template
+908,exact duplicate of line 768,spam,ar,test,synthetic_template
+909,exact duplicate of line 769,spam,ar,train,synthetic_template
+910,exact duplicate of line 770,spam,ar,train,synthetic_template
+911,exact duplicate of line 771,spam,ar,train,synthetic_template
+912,exact duplicate of line 772,spam,ar,train,synthetic_template
+913,exact duplicate of line 773,spam,ar,train,synthetic_template
+914,exact duplicate of line 774,spam,ar,train,synthetic_template
+915,exact duplicate of line 775,spam,ar,train,synthetic_template
+916,exact duplicate of line 776,spam,ar,test,synthetic_template
+917,exact duplicate of line 777,spam,ar,train,synthetic_template
+918,exact duplicate of line 778,spam,ar,test,synthetic_template
+919,exact duplicate of line 779,spam,ar,train,synthetic_template
+920,exact duplicate of line 780,spam,ar,train,synthetic_template
+921,exact duplicate of line 781,spam,ar,train,synthetic_template
+922,exact duplicate of line 782,spam,ar,train,synthetic_template
+923,exact duplicate of line 763,spam,ar,train,synthetic_template
+924,exact duplicate of line 764,spam,ar,test,synthetic_template
+925,exact duplicate of line 765,spam,ar,test,synthetic_template
+926,exact duplicate of line 766,spam,ar,train,synthetic_template
+927,exact duplicate of line 767,spam,ar,train,synthetic_template
+928,exact duplicate of line 768,spam,ar,train,synthetic_template
+929,exact duplicate of line 769,spam,ar,train,synthetic_template
+930,exact duplicate of line 770,spam,ar,train,synthetic_template
+931,exact duplicate of line 771,spam,ar,train,synthetic_template
+932,exact duplicate of line 772,spam,ar,train,synthetic_template
+933,exact duplicate of line 773,spam,ar,train,synthetic_template
+934,exact duplicate of line 774,spam,ar,train,synthetic_template
+935,exact duplicate of line 775,spam,ar,train,synthetic_template
+936,exact duplicate of line 776,spam,ar,train,synthetic_template
+937,exact duplicate of line 777,spam,ar,train,synthetic_template
+938,exact duplicate of line 778,spam,ar,train,synthetic_template
+939,exact duplicate of line 779,spam,ar,train,synthetic_template
+940,exact duplicate of line 780,spam,ar,train,synthetic_template
+941,exact duplicate of line 781,spam,ar,train,synthetic_template
+942,exact duplicate of line 782,spam,ar,train,synthetic_template
+943,exact duplicate of line 763,spam,ar,test,synthetic_template
+944,exact duplicate of line 764,spam,ar,train,synthetic_template
+945,exact duplicate of line 765,spam,ar,train,synthetic_template
+946,exact duplicate of line 766,spam,ar,train,synthetic_template
+947,exact duplicate of line 767,spam,ar,test,synthetic_template
+948,exact duplicate of line 768,spam,ar,train,synthetic_template
+949,exact duplicate of line 769,spam,ar,test,synthetic_template
+950,exact duplicate of line 770,spam,ar,train,synthetic_template
+951,exact duplicate of line 771,spam,ar,test,synthetic_template
+952,exact duplicate of line 772,spam,ar,train,synthetic_template
+953,exact duplicate of line 773,spam,ar,test,synthetic_template
+954,exact duplicate of line 774,spam,ar,train,synthetic_template
+955,exact duplicate of line 775,spam,ar,test,synthetic_template
+956,exact duplicate of line 776,spam,ar,train,synthetic_template
+957,exact duplicate of line 777,spam,ar,test,synthetic_template
+958,exact duplicate of line 778,spam,ar,train,synthetic_template
+959,exact duplicate of line 779,spam,ar,train,synthetic_template
+960,exact duplicate of line 780,spam,ar,test,synthetic_template
+961,exact duplicate of line 781,spam,ar,train,synthetic_template
+962,exact duplicate of line 782,spam,ar,train,synthetic_template
+963,exact duplicate of line 763,spam,ar,train,synthetic_template
+964,exact duplicate of line 764,spam,ar,train,synthetic_template
+965,exact duplicate of line 765,spam,ar,train,synthetic_template
+966,exact duplicate of line 766,spam,ar,train,synthetic_template
+967,exact duplicate of line 767,spam,ar,train,synthetic_template
+968,exact duplicate of line 768,spam,ar,train,synthetic_template
+969,exact duplicate of line 769,spam,ar,train,synthetic_template
+970,exact duplicate of line 770,spam,ar,test,synthetic_template
+971,exact duplicate of line 771,spam,ar,train,synthetic_template
+972,exact duplicate of line 772,spam,ar,train,synthetic_template
+973,exact duplicate of line 773,spam,ar,train,synthetic_template
+974,exact duplicate of line 774,spam,ar,train,synthetic_template
+975,exact duplicate of line 775,spam,ar,train,synthetic_template
+976,exact duplicate of line 776,spam,ar,train,synthetic_template
+977,exact duplicate of line 777,spam,ar,train,synthetic_template
+978,exact duplicate of line 778,spam,ar,train,synthetic_template
+979,exact duplicate of line 779,spam,ar,train,synthetic_template
+980,exact duplicate of line 780,spam,ar,train,synthetic_template
+981,exact duplicate of line 781,spam,ar,train,synthetic_template
+982,exact duplicate of line 782,spam,ar,test,synthetic_template
+983,exact duplicate of line 763,spam,ar,train,synthetic_template
+984,exact duplicate of line 764,spam,ar,train,synthetic_template
+985,exact duplicate of line 765,spam,ar,train,synthetic_template
+986,exact duplicate of line 766,spam,ar,train,synthetic_template
+987,exact duplicate of line 767,spam,ar,train,synthetic_template
+988,exact duplicate of line 768,spam,ar,train,synthetic_template
+989,exact duplicate of line 769,spam,ar,train,synthetic_template
+990,exact duplicate of line 770,spam,ar,train,synthetic_template
+991,exact duplicate of line 771,spam,ar,train,synthetic_template
+992,exact duplicate of line 772,spam,ar,test,synthetic_template
+993,exact duplicate of line 773,spam,ar,test,synthetic_template
+994,exact duplicate of line 774,spam,ar,test,synthetic_template
+995,exact duplicate of line 775,spam,ar,train,synthetic_template
+996,exact duplicate of line 776,spam,ar,train,synthetic_template
+997,exact duplicate of line 777,spam,ar,train,synthetic_template
+998,exact duplicate of line 778,spam,ar,test,synthetic_template
+999,exact duplicate of line 779,spam,ar,train,synthetic_template
+1000,exact duplicate of line 780,spam,ar,train,synthetic_template
+1001,exact duplicate of line 781,spam,ar,train,synthetic_template

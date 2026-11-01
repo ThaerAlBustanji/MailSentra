@@ -1,0 +1,67 @@
+{
+  "model": "ham_spam_B_no_dates.joblib",
+  "test_sha256": "41d5556eccae9a55a6c916722c8d2a98283ae9e0f81c424f2b7f4ac703431e78",
+  "excluded_seen_by_current_model": 175,
+  "results": {
+    "B, full test": {
+      "n": 614,
+      "spam_precision": 0.9166666666666666,
+      "spam_recall": 1.0,
+      "spam_f1": 0.9565217391304348,
+      "ham_precision": 1.0,
+      "ham_recall": 0.9601873536299765,
+      "ham_f1": 0.9796893667861409,
+      "macro_f1": 0.9681055529582878,
+      "confusion": [
+        [
+          410,
+          17
+        ],
+        [
+          0,
+          187
+        ]
+      ]
+    },
+    "B, unseen by current model": {
+      "n": 439,
+      "spam_precision": 0.9324324324324325,
+      "spam_recall": 1.0,
+      "spam_f1": 0.965034965034965,
+      "ham_precision": 1.0,
+      "ham_recall": 0.9667774086378738,
+      "ham_f1": 0.9831081081081081,
+      "macro_f1": 0.9740715365715366,
+      "confusion": [
+        [
+          291,
+          10
+        ],
+        [
+          0,
+          138
+        ]
+      ]
+    },
+    "current model (suspicious read as spam), unseen": {
+      "n": 439,
+      "spam_precision": 0.9621212121212122,
+      "spam_recall": 0.9202898550724637,
+      "spam_f1": 0.9407407407407408,
+      "ham_precision": 0.9641693811074918,
+      "ham_recall": 0.9833887043189369,
+      "ham_f1": 0.9736842105263158,
+      "macro_f1": 0.9572124756335283,
+      "confusion": [
+        [
+          296,
+          5
+        ],
+        [
+          11,
+          127
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+original_id,subtype,decision,reason
+synthetic-ar-spam-0001,promotional,retained,genuine promotional email wording
+synthetic-ar-spam-0002,prize_scam,excluded,"prize fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0003,investment_scam,excluded,"investment fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0004,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0005,promotional,rewritten,original read as advice to check the store name and return policy
+synthetic-ar-spam-0006,advance_fee,excluded,"advance-fee fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0007,job_scam,excluded,"job fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0008,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0009,promotional,retained,genuine promotional email wording
+synthetic-ar-spam-0010,advance_fee,excluded,"advance-fee fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0011,job_scam,excluded,"job fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0012,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0013,promotional,retained,genuine promotional email wording
+synthetic-ar-spam-0014,loan_scam,excluded,"loan fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0015,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0016,promotional,rewritten,original read as warning not to share payment data and to verify the source
+synthetic-ar-spam-0017,delivery_scam,excluded,"delivery-fee fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0018,investment_scam,excluded,"investment fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0019,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0020,promotional,retained,genuine promotional email wording
+synthetic-ar-spam-0021,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0022,prize_scam,excluded,"prize fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0023,loan_scam,excluded,"loan fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0024,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0025,promotional,rewritten,original read as advice to verify the product source
+synthetic-ar-spam-0026,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0027,advance_fee,excluded,"advance-fee fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0028,promotional,rewritten,original read as advice to check the trial end date and how to cancel
+synthetic-ar-spam-0029,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0030,promotional,rewritten,original read as advice to request a written quote and verify delivery costs
+synthetic-ar-spam-0031,investment_scam,excluded,"investment fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0032,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0033,promotional,retained,genuine promotional email wording
+synthetic-ar-spam-0034,advance_fee,excluded,"advance-fee fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0035,promotional,rewritten,original read as advice to check the next renewal price and cancellation terms
+synthetic-ar-spam-0036,job_scam,excluded,"job fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0037,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0038,promotional,retained,genuine promotional email wording
+synthetic-ar-spam-0039,advance_fee,excluded,"advance-fee fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0040,prize_scam,excluded,"prize fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0041,promotional,retained,genuine promotional email wording
+synthetic-ar-spam-0042,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0043,loan_scam,excluded,"loan fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0044,promotional,rewritten,original read as advice to verify the warranty and the seller's source
+synthetic-ar-spam-0045,investment_scam,excluded,"investment fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0046,delivery_scam,excluded,"delivery-fee fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0047,promotional,rewritten,original read as advice to check the store name before entering payment data
+synthetic-ar-spam-0048,phishing,excluded,"phishing (credential theft) belongs to the phishing class, not spam; not relabelled"
+synthetic-ar-spam-0049,job_scam,excluded,"job fraud belongs to the phishing/fraud class, not spam; not relabelled"
+synthetic-ar-spam-0050,promotional,retained,genuine promotional email wording

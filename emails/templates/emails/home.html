@@ -1,0 +1,192 @@
+{% extends "emails/base.html" %}
+{% load static %}
+
+{% block title %}MailSentra · Trust every signal.{% endblock %}
+
+{% block scripts %}<script src="{% static 'emails/js/analyzer.js' %}" defer></script>{% endblock %}
+
+{% block content %}
+<div class="shell">
+  {% include "emails/partials/site_header.html" %}
+
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero__copy">
+      <p class="eyebrow">Trust every signal.</p>
+      <h1 class="hero__title" id="hero-title">Know whether an email is safe before you act on it.</h1>
+      <p class="hero__lead">MailSentra is designed to examine a raw message&thinsp;&mdash;&thinsp;its headers, sender, links, and wording&thinsp;&mdash;&thinsp;to identify phishing and other threats, and to explain the signals behind every verdict.</p>
+    </div>
+
+    <ul class="features" aria-label="What MailSentra is built for">
+      <li class="feature">
+        <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield-alert"></use></svg></span>
+        <div>
+          <p class="feature__title">Threat detection</p>
+          <p class="feature__text">Built to flag phishing, spoofing, and risky links.</p>
+        </div>
+      </li>
+      <li class="feature">
+        <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+        <div>
+          <p class="feature__title">Local AI by default</p>
+          <p class="feature__text">Analysis designed to stay on your MailSentra server.</p>
+        </div>
+      </li>
+      <li class="feature">
+        <span class="feature__icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
+        <div>
+          <p class="feature__title">Email intelligence</p>
+          <p class="feature__text">Headers, senders, and intent explained plainly.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+</div>
+
+<main class="workspace container" id="main">
+  <form class="analyzer analyzer--preview" id="analyze-form" method="post" action="{% url 'emails:analyze' %}" enctype="multipart/form-data" novalidate aria-labelledby="analyzer-title"
+    data-max-file-bytes="{{ max_file_bytes }}" data-max-file-label="{{ max_file_label }}" data-max-text-chars="{{ max_text_chars }}">
+    {% csrf_token %}
+    <input type="hidden" name="input_mode" id="input-mode" value="{{ mode }}">
+
+    <div class="analyzer__pane analyzer__pane--source">
+      <div class="analyzer__head">
+        <h2 class="analyzer__title" id="analyzer-title">Analyze an email</h2>
+        <p class="analyzer__subtitle">Upload or paste an email to fill in the preview, or type its details there, then choose how it should be analyzed.</p>
+      </div>
+
+      {# Step 1: optional email source #}
+      <section class="step" aria-labelledby="step-source-title">
+        <h3 class="step__title" id="step-source-title"><span class="step__num" aria-hidden="true">1</span>Email source <span class="badge badge--muted">Optional</span></h3>
+
+        <div class="tabs" role="tablist" aria-label="Email input method">
+          <button class="tab" type="button" role="tab" id="tab-upload" data-mode="upload" aria-controls="panel-upload" aria-selected="{% if mode == 'upload' %}true{% else %}false{% endif %}"{% if mode != 'upload' %} tabindex="-1"{% endif %}>
+            <svg class="icon" aria-hidden="true"><use href="#i-upload"></use></svg>Upload file
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-paste" data-mode="paste" aria-controls="panel-paste" aria-selected="{% if mode == 'paste' %}true{% else %}false{% endif %}"{% if mode != 'paste' %} tabindex="-1"{% endif %}>
+            <svg class="icon" aria-hidden="true"><use href="#i-clipboard"></use></svg>Paste email
+          </button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-upload" aria-labelledby="tab-upload"{% if mode != 'upload' %} hidden{% endif %}>
+          <div class="dropzone{% if form.email_file.errors %} is-invalid{% endif %}" id="dropzone" data-state="empty">
+            <input class="visually-hidden" type="file" id="email-file" name="email_file" accept=".eml,.txt" tabindex="-1" aria-label="Email file (.eml or .txt)">
+
+            <div class="dropzone__empty" id="dropzone-empty">
+              <span class="dropzone__icon" aria-hidden="true"><svg class="icon"><use href="#i-upload"></use></svg></span>
+              <p class="dropzone__title">Drag and drop an email file here</p>
+              <p class="dropzone__hint" id="file-help">.eml or .txt, up to {{ max_file_label }}</p>
+              <button class="btn btn--secondary" type="button" id="browse-btn" aria-describedby="file-help file-error"{% if form.email_file.errors %} aria-invalid="true"{% endif %}>Browse files</button>
+            </div>
+
+            <div class="file-card" id="file-card" hidden>
+              <span class="file-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-file"></use></svg></span>
+              <div class="file-card__meta">
+                <p class="file-card__name" id="file-name"></p>
+                <p class="file-card__size" id="file-size"></p>
+              </div>
+              <div class="file-card__actions">
+                <button class="btn btn--ghost btn--sm" type="button" id="replace-btn">
+                  <svg class="icon" aria-hidden="true"><use href="#i-refresh"></use></svg>Replace
+                </button>
+                <button class="icon-btn" type="button" id="remove-btn" aria-label="Remove selected file">
+                  <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <p class="field-error" id="file-error" aria-live="polite">{% include "emails/partials/field_error.html" with message=form.email_file.errors.0 %}</p>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-paste" aria-labelledby="tab-paste"{% if mode != 'paste' %} hidden{% endif %}>
+          <label class="field-label" for="email-text">Raw email source</label>
+          <textarea class="textarea" id="email-text" name="email_text" rows="8" spellcheck="false" autocomplete="off" aria-describedby="text-help text-error"{% if form.email_text.errors %} aria-invalid="true"{% endif %}
+            placeholder="From: &quot;IT Service Desk&quot; &lt;it-support@example.com&gt;&#10;To: you@example.com&#10;Subject: Action required: confirm your mailbox&#10;Date: Mon, 26 Oct 2026 09:14:00 +0000&#10;&#10;Paste the complete message here, headers and body&hellip;">
+{% if mode == 'paste' %}{{ form.email_text.value|default:'' }}{% endif %}</textarea>
+          <div class="field-meta">
+            <p class="field-help" id="text-help">Include the full headers to fill in the sender and subject too.</p>
+            <p class="char-count" id="char-count">0 characters</p>
+          </div>
+          <p class="field-error" id="text-error" aria-live="polite">{% include "emails/partials/field_error.html" with message=form.email_text.errors.0 %}</p>
+        </div>
+
+        <div class="source-actions">
+          <button class="btn btn--secondary" type="submit" id="extract-btn" formaction="{% url 'emails:home' %}" formnovalidate>
+            <span class="btn__spinner" aria-hidden="true"></span>
+            <svg class="icon btn__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <span class="btn__label" id="extract-label">Extract details</span>
+          </button>
+          <p class="source-actions__hint">Fills in the email preview. A chosen file is extracted automatically.</p>
+        </div>
+      </section>
+
+    </div>
+
+    {# Email details are shown and edited in the preview panel. #}
+    {% include "emails/partials/email_preview.html" %}
+
+    <div class="analyzer__pane analyzer__pane--options">
+      {# Step 2: analysis engine #}
+      <fieldset class="step">
+        <legend class="step__title"><span class="step__num" aria-hidden="true">2</span>Analysis engine</legend>
+
+        <div class="engine-options">
+          <label class="engine">
+            <input class="engine__input" type="radio" name="engine" value="local"{% if engine == 'local' %} checked{% endif %}>
+            <span class="engine__body">
+              <span class="engine__head">
+                <span class="engine__icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"></use></svg></span>
+                <span class="engine__name">Local AI model</span>
+                <span class="badge badge--accent">Default</span>
+                <span class="engine__radio" aria-hidden="true"></span>
+              </span>
+              <span class="engine__desc">Designed to process the message without sending its content to an external AI provider.</span>
+            </span>
+          </label>
+
+          <label class="engine">
+            <input class="engine__input" type="radio" name="engine" value="external"{% if engine == 'external' %} checked{% endif %}>
+            <span class="engine__body">
+              <span class="engine__head">
+                <span class="engine__icon" aria-hidden="true"><svg class="icon"><use href="#i-cloud"></use></svg></span>
+                <span class="engine__name">External AI</span>
+                <span class="badge badge--warn">Shares data</span>
+                <span class="engine__radio" aria-hidden="true"></span>
+              </span>
+              <span class="engine__desc">Analyzes the email with the configured Groq model. The sender, subject, and body are sent to that provider.</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="consent" id="external-consent"{% if engine != 'external' %} hidden{% endif %}>
+          <svg class="icon consent__icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+          <div>
+            <p class="consent__title">Email content may leave MailSentra</p>
+            <p class="consent__text">With External AI, this email&rsquo;s sender, subject, and body are sent to the configured provider (Groq) and handled under its terms. Attachments are never sent.</p>
+            <label class="checkbox">
+              <input type="checkbox" id="external-consent-check" name="external_consent" value="1" aria-describedby="consent-error"{% if details.external_consent.value %} checked{% endif %}{% if details.external_consent.errors %} aria-invalid="true"{% endif %}>
+              <span>I understand and choose to use External AI for this email.</span>
+            </label>
+            <p class="field-error" id="consent-error" aria-live="polite">{% include "emails/partials/field_error.html" with message=details.external_consent.errors.0 %}</p>
+          </div>
+        </div>
+      </fieldset>
+
+      {# Analyze: opens the results page #}
+      <div class="actions">
+        <p class="field-error actions__error" id="form-error" aria-live="polite">{% include "emails/partials/field_error.html" with message=other_error %}</p>
+        <button class="btn btn--primary btn--lg" type="submit" id="analyze-btn" aria-describedby="analyze-help">
+          <span class="btn__spinner" aria-hidden="true"></span>
+          <span class="btn__label" id="analyze-label">Analyze email</span>
+          <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </button>
+        <p class="actions__help" id="analyze-help">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          <span id="analyze-help-text">Opens the results page after the selected engine analyzes the email. Details are held in server memory for up to 15 minutes and never saved.</span>
+        </p>
+      </div>
+    </div>
+  </form>
+</main>
+
+{% include "emails/partials/site_footer.html" %}
+{% endblock %}

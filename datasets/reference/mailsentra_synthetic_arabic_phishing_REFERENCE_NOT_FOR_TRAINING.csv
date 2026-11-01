@@ -1,0 +1,1201 @@
+﻿email_id,language,label,subject,body,text,source_type,scenario_family,variant_id,split,is_synthetic,notes,training_eligible,exclusion_reason
+AR_SYN_PHISHING_02_10,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا هبة، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا هبة، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_06,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,6,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_10,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_09,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,9,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_08,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,8,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_06,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_07,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,7,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_10,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_07,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,7,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_08,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_06,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,6,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_04,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_06,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_02,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_07,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_01,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,1,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_04,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_01,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_06,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,6,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_02,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,2,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_07,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_09,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,9,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_02,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,2,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_10,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,10,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_04,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_10,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_08,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_10,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,10,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_03,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_07,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_09,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,9,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_07,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,7,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_03,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا خالد، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا خالد، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_09,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_05,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_05,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا ليلى، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا ليلى، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_05,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_06,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,6,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_05,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,5,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_05,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_10,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_04,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_03,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,3,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_07,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,7,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_07,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_03,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,3,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_03,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_08,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_06,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_04,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,4,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_02,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_05,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_01,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_08,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_02,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,2,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_09,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_01,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_04,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_10,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,10,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_10,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_07,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_03,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_01,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_08,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_04,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_03,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_10,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_09,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_06,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_04,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_02,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,2,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_03,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,3,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_01,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,1,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_02,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_02,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_01,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_03,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_04,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_01,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,1,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_07,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا يوسف، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا يوسف، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_09,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_10,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,10,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_02,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا نور، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا نور، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_10,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_06,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_08,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,8,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_04,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,4,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_08,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_07,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,7,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_09,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_10,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,10,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_08,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_07,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_09,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_04,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_05,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_05,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,5,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_05,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_04,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_09,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,9,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_02,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_02,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_06,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_03,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_08,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,8,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_10,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_02,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_05,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_03,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,3,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_06,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_09,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_01,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_02,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_01,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_03,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_01,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_04,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_03,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_06,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_08,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_03,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_08,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_09,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_10,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_10,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_02,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,2,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_04,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,4,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_08,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_06,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,6,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_07,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,7,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_03,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_01,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,1,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_01,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_03,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_06,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا ريم، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا ريم، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_02,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_08,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_10,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_03,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,3,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_10,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,10,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_01,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا سارة، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا سارة، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_09,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,9,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_09,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_08,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,8,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_07,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_01,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,1,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_04,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,4,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_05,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,5,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_05,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_06,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_04,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_07,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_05,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,5,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_08,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_07,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_01,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_07,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_05,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,5,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_03,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_04,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,4,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_14_04,ar,phishing,تغيير بيانات الدفع,"تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تغيير بيانات الدفع
+تطلب الرسالة استخدام حساب مصرفي جديد لدفع فاتورة وتضغط لإتمام التحويل فورًا. اتصل بالمورد عبر رقم معروف للتحقق من أي تغيير في بيانات الدفع.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_14,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_01,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_05_09,ar,phishing,تحديث بيانات الراتب,"الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تحديث بيانات الراتب
+الموظف العزيز، تطلب الرسالة تحديث بيانات الراتب والحساب البنكي عبر نموذج خارجي خلال وقت قصير. لا ترسل معلومات مالية؛ اتصل بالموارد البشرية عبر وسيلة معروفة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_05,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_15_08,ar,phishing,رمز تحقق مطلوب,"تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رمز تحقق مطلوب
+تطلب الرسالة الرد برمز التحقق الذي وصل إلى هاتفك بحجة تأمين الحساب. لا تشارك رموز التحقق عبر البريد أو مع أي شخص.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_15,8,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_18_02,ar,phishing,جائزة تتطلب بيانات,"تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: جائزة تتطلب بيانات
+تزعم الرسالة أنك ربحت جائزة وتطلب دفع رسوم أو إدخال بيانات البطاقة لاستلامها. لا تدفع رسومًا لجائزة غير متوقعة، وتحقق من المسابقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_18,2,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_07,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_08,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا محمد، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا محمد، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_05,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_06,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_10,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_09,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا عمر، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا عمر، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_09,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_02,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_04,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,4,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_13_01,ar,phishing,استعادة حساب اجتماعي,"تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استعادة حساب اجتماعي
+تدّعي الرسالة وجود بلاغ ضد حسابك وتطلب تسجيل الدخول إلى صفحة خارجية خلال ساعات. افتح التطبيق الرسمي وافحص التنبيهات من داخله.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_13,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_03,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,3,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_02,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_06,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_08,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,8,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_01_02,ar,phishing,تأكيد بيانات الحساب المصرفي,"عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تأكيد بيانات الحساب المصرفي
+عميلنا العزيز، تدّعي هذه الرسالة وجود مشكلة في حسابك وتطلب إدخال اسم المستخدم وكلمة المرور ورمز التحقق عبر رابط غير موثوق. لا تتبع هذه التعليمات؛ تحقق من حسابك عبر التطبيق الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_01,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_07,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_16_09,ar,phishing,انتهاء نطاق الموقع,"تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: انتهاء نطاق الموقع
+تزعم الرسالة أن نطاقك سينتهي اليوم وتطلب دفع رسوم عبر رابط غير مألوف. تحقق من شركة تسجيل النطاق من خلال حسابك الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_16,9,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_09,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_03_08,ar,phishing,رسوم تسليم الطرد,"عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: رسوم تسليم الطرد
+عزيزي العميل، تدّعي الرسالة أن طردك محتجز وتطلب دفع رسوم صغيرة عبر رابط غير معروف وإدخال بيانات البطاقة. تحقق من رقم الشحنة في الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_03,8,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_05,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_20_05,ar,phishing,بوابة جامعية مزعومة,"تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: بوابة جامعية مزعومة
+تطلب الرسالة تحديث كلمة المرور والرقم الجامعي عبر نموذج غير معروف بحجة إيقاف التسجيل. ادخل إلى بوابة الجامعة من عنوانها المعتاد.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_20,5,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_09_05,ar,phishing,تبرع عاجل مزعوم,"تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تبرع عاجل مزعوم
+تستخدم الرسالة قصة طارئة للضغط عليك وإرسال تبرع إلى حساب غير موثق. تحقق من تسجيل المؤسسة وبياناتها عبر مصادر مستقلة قبل إرسال المال.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_09,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_19_06,ar,phishing,تنبيه استضافة,"تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه استضافة
+تدّعي الرسالة أن خدمة الاستضافة ستُحذف وتطلب إدخال بيانات الدخول والدفع في صفحة خارجية. تحقق من لوحة التحكم الرسمية ولا تستخدم رابط الرسالة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_19,6,test,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_11_05,ar,phishing,تجديد اشتراك مزعوم,"تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تجديد اشتراك مزعوم
+تزعم الرسالة أن اشتراكك سيتوقف وتطلب إدخال بيانات البطاقة عبر رابط لإتمام التجديد. افتح التطبيق الرسمي للتحقق من حالة الاشتراك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_11,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_03,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,3,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_06,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_12_01,ar,phishing,إشعار حكومي مزعوم,"تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إشعار حكومي مزعوم
+تنتحل الرسالة صفة جهة حكومية وتطلب إدخال رقم الهوية ورمز التحقق عبر رابط قصير. لا تشارك رموز التحقق وتأكد من الإشعار عبر الموقع الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_12,1,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_08_05,ar,phishing,طلب عاجل من المدير,"تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: طلب عاجل من المدير
+تنتحل الرسالة صفة مدير وتطلب تحويل مبلغ أو شراء بطاقات هدايا بسرية وبشكل عاجل. لا تنفذ التحويل بناءً على البريد وحده؛ أكد الطلب عبر قناة مستقلة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_08,5,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_17_01,ar,phishing,ملف طبي مزعوم,"تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: ملف طبي مزعوم
+تدّعي الرسالة وجود نتيجة طبية سرية وتطلب تسجيل الدخول إلى بوابة خارجية. لا تدخل بياناتك من رابط غير متوقع؛ تواصل مع مقدم الخدمة عبر القنوات المعتادة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_17,1,validation,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_10,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,10,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_02_04,ar,phishing,تنبيه إيقاف الحساب,"مرحبًا أحمد، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: تنبيه إيقاف الحساب
+مرحبًا أحمد، تزعم الرسالة أن حسابك سيغلق خلال يومين ما لم تؤكد بيانات الدخول عبر صفحة خارجية. لا تستخدم الرابط، وافحص حسابك من التطبيق الرسمي مباشرة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_02,4,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_10_02,ar,phishing,عرض عمل مشبوه,"تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: عرض عمل مشبوه
+تزعم الرسالة أنك قُبلت في وظيفة دون مقابلة وتطلب دفع رسوم تجهيز أو إرسال الهوية عبر رابط مجهول. تحقق من الشركة ولا تدفع رسوم توظيف غير موثوقة.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_10,2,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_06_09,ar,phishing,استرداد مالي مزعوم,"تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: استرداد مالي مزعوم
+تخبرك الرسالة بوجود مبلغ مسترد وتطلب رقم الهوية وبيانات البطاقة لاستلامه من رابط. لا تقدم المعلومات، وتحقق من الجهة عبر موقعها الرسمي.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_06,9,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_07_07,ar,phishing,مستند مشترك,"تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: مستند مشترك
+تدّعي الرسالة أن مستندًا مهمًا تمت مشاركته معك وتطلب تسجيل الدخول عبر صفحة خارجية. تحقق من المرسل وافتح منصة الملفات من عنوانها المعروف.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_07,7,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.
+AR_SYN_PHISHING_04_06,ar,phishing,إعادة تعيين كلمة المرور,"تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.","Subject: إعادة تعيين كلمة المرور
+تزعم الرسالة تلقي طلب لتغيير كلمة المرور وتطلب تسجيل الدخول عبر صفحة خارجية لإلغاء الطلب. إذا لم تطلب التغيير، افتح الموقع الرسمي بنفسك.
+
+ملاحظة توعوية: لا تشارك كلمات المرور أو رموز التحقق، وتحقق من الجهة عبر قناة مستقلة.",synthetic_arabic_email,phishing_04,6,train,True,Synthetic Arabic email for development; not a real message.,False,Describes or warns about phishing instead of being a phishing message; kept for reference only. Do not use for training or evaluation.

@@ -1,0 +1,77 @@
+{# Email preview: the single place the email details are shown and edited. Rendered inside #analyze-form. #}
+{% with body=details.body.value|default:'' attachments=details.attachments.value %}
+<aside class="result" id="email-preview" data-state="{% if body.strip %}ready{% else %}empty{% endif %}" aria-labelledby="preview-panel-title">
+  <div class="result__head">
+    <h2 class="result__title" id="preview-panel-title">Email preview</h2>
+    <span class="result__state" id="preview-state">{% if body.strip %}Ready to analyze{% else %}Awaiting details{% endif %}</span>
+  </div>
+
+  {% if parsed %}
+  <p class="details-status" role="status">
+    <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+    <span>Filled from {% if parsed.source == 'file' %}&ldquo;{{ parsed.filename }}&rdquo;{% else %}the pasted source{% endif %}. Review or edit the details below before analyzing.</span>
+  </p>
+  {% else %}
+  <p class="preview-panel__hint">Upload or paste an email to fill these in, or type the details yourself.</p>
+  {% endif %}
+
+  <input type="hidden" name="source" id="details-source" value="{{ details.source.value|default:'' }}">
+
+  <section class="preview preview--editable" aria-label="Email details">
+    <div class="preview__field">
+      <label class="preview__field-label" for="details-sender">From</label>
+      <input class="input input--compact" type="text" id="details-sender" name="sender" maxlength="1000" autocomplete="off" spellcheck="false"
+        placeholder="Optional, e.g. IT Desk &lt;it@example.com&gt;" value="{{ details.sender.value|default:'' }}"
+        aria-describedby="sender-error"{% if details.sender.errors %} aria-invalid="true"{% endif %}>
+      <p class="field-error" id="sender-error" aria-live="polite">{% include "emails/partials/field_error.html" with message=details.sender.errors.0 %}</p>
+    </div>
+
+    <div class="preview__field">
+      <label class="preview__field-label" for="details-subject">Subject</label>
+      <input class="input input--compact" type="text" id="details-subject" name="subject" maxlength="1000" autocomplete="off"
+        placeholder="Optional" value="{{ details.subject.value|default:'' }}"
+        aria-describedby="subject-error"{% if details.subject.errors %} aria-invalid="true"{% endif %}>
+      <p class="field-error" id="subject-error" aria-live="polite">{% include "emails/partials/field_error.html" with message=details.subject.errors.0 %}</p>
+    </div>
+
+    {% if details.source.value %}
+    <div class="preview__field preview__field--static">
+      <span class="preview__field-label">Source</span>
+      <span>{{ details.source.value }}</span>
+    </div>
+    {% endif %}
+
+    {% if attachments %}
+    <div class="preview__field preview__field--static">
+      <span class="preview__field-label">Attachments</span>
+      <div>
+        <span class="preview__missing">{{ attachments|length }} listed, never opened</span>
+        <ul class="preview__attachments">
+          {% for name in attachments %}<li><svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg><span>{{ name }}</span><input type="hidden" name="attachments" value="{{ name }}"></li>{% endfor %}
+        </ul>
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="preview__field preview__field--body">
+      <div class="preview__body-head">
+        <label class="preview__label" for="details-body">Body</label>
+        <span class="preview__hint">{% if parsed.body_format == 'html' %}Converted from HTML to plain text · {% endif %}Required</span>
+      </div>
+      <textarea class="textarea textarea--reading" id="details-body" name="body" rows="14" aria-describedby="body-help body-error"{% if details.body.errors %} aria-invalid="true"{% endif %}
+        placeholder="The message text, e.g. &ldquo;Dear customer, we noticed unusual activity&hellip;&rdquo;">
+{{ body }}</textarea>
+      <div class="field-meta">
+        <p class="field-help" id="body-help">This is the text that will be analyzed.</p>
+        <p class="char-count" id="body-count">0 characters</p>
+      </div>
+      <p class="field-error" id="body-error" aria-live="polite">{% include "emails/partials/field_error.html" with message=details.body.errors.0 %}</p>
+    </div>
+  </section>
+
+  <p class="next-step">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+    <span><strong>Analyze email</strong> opens the results page with the classification, explanation, and warning signals.</span>
+  </p>
+</aside>
+{% endwith %}
